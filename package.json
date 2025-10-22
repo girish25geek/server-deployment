@@ -1,0 +1,21 @@
+{
+  "name": "node-todo",
+  "version": "1.0.0",
+  "description": "Simple NodeJS TODO API for deployment",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "morgan": "^1.10.0"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "author": "deploy",
+  "license": "MIT"
+}
+
